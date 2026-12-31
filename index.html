@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moon Drafts</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#2b2d5c">
+<style>
+:root{--bg:#eceef8;--card:#fff;--ink:#232447;--line:#c9cce3;--accent:#5747b8;--petal:#f2a7c3;--bad:#c4264b}
+@media(prefers-color-scheme:dark){:root{--bg:#17182e;--card:#232542;--ink:#e9e9f7;--line:#424569;--accent:#a99cff;--bad:#ff7d99}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}
+header,main{max-width:720px;margin:auto;padding:14px}h1{font:italic 30px Georgia,serif;margin:0 0 10px}
+nav,.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,.pick{font:inherit;padding:8px 13px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.on{background:var(--accent);color:var(--bg);border-color:var(--accent)}button.danger{color:var(--bad)}
+input[type=text],textarea,select{width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+label{display:block;margin:12px 0 4px;font-weight:600}.check{font-weight:400}
+.count{font-size:13px;text-align:right}.over{color:var(--bad);font-weight:700}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.thumbs img{width:96px;height:96px;object-fit:cover;border-radius:10px}
+.post{background:var(--card);border-radius:14px;padding:12px;margin:10px 0;border-left:5px solid var(--petal)}.post img{width:72px;height:72px;object-fit:cover;border-radius:8px}
+#status{min-height:1.4em;font-size:14px;margin-top:8px}
+.rich{min-height:120px;padding:10px;margin:8px 0;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}.rich img{max-width:100%}.rich a{color:var(--accent)}
+summary{cursor:pointer;font-weight:600;padding:4px 0}details[open] summary{margin-bottom:10px}
+</style></head><body>
+<header><h1>Moon Drafts</h1><nav><button id="new">Make new post</button><button id="current">Current post</button><button id="saved">Saved posts</button><button id="notes">My notes</button><button id="folder">Choose folder</button></nav><div id="status"></div></header>
+<main id="view"></main><script src="app.js"></script></body></html>
